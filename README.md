@@ -43,7 +43,7 @@ vibe coding 過程常用來控制開發的文件檔名參考清冊。「本範�
 |---|---|---|---|
 | `glossary.md` | 術語表：專案用語、縮寫與中英對照 | ✔ | DDD |
 | `roadmap.md` | 總進程與未來方向 | ✔ | |
-| `process.md` | 開發流程：分支、審查、發布 | | |
+| `process.md` | 開發流程：分支、審查、發布；本範本僅作議題／後記 stage 的工作順序（選用） | ✔ | |
 | `conventions.md` | 命名與程式風格規範，code review 的依據 | | |
 | `constitution.md` | 專案不可違反的原則 | | spec-kit |
 | `progress.md` | 進度與目前狀態，跨對話延續 | | Cline Memory Bank |
@@ -63,6 +63,6 @@ vibe coding 過程常用來控制開發的文件檔名參考清冊。「本範�
 | `spec.md` | 規格，本範本以 BDD 格式撰寫 | ✔ | spec-kit |
 | `design.md` | 設計 | ✔ | Kiro、OpenSpec |
 | `plan.md` | 實作計畫；本範本只以 `<subject>-plan.md` 形式用於議題 | ✔ | spec-kit |
-| `tasks.md` | 任務清單與勾選狀態；議題用 `<subject>-tasks.md` | ✔ | Kiro、spec-kit、OpenSpec |
+| `tasks.json` | 任務清單與狀態（JSON）；議題用 `<subject>-tasks.json` | ✔ | Kiro、spec-kit、OpenSpec |
 | `<subject>-record.md` | 後記：改了什麼、為什麼、影響範圍 | ✔ | |
 | `changes-archive/` | 完成後歸檔 | ✔ | |
