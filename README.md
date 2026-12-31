@@ -25,6 +25,7 @@ docs/
 - BDD：Behavior-Driven Development，行為驅動開發。以協作為核心的敏捷軟體開發方法，規格以「Given-When-Then」格式撰寫。
 - CRC cards：Class-Responsibility-Collaborator cards，類別-職責-合作者卡片。用於物件導向分析與設計（OOAD）的視覺化與腦力激盪工具。團隊為系統中每個重要類別建立一張實體索引卡或數位白板卡片，在寫程式前快速梳理物件分工與互動。
 - FP：Functional Programming, 函數式程式設計的哲學核心，可以濃縮為一句話：把程式視為「資料經過純函式轉換的管線」，而不是「透過指令一步步修改共享狀態的機器」。
+- seam：接縫/縫合點，是你「不需要修改既有程式碼，就能改變其行為」的位置。
 
 ## 典範文件檔名與用途
 
